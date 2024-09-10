@@ -23,7 +23,7 @@ This script scans and analyses documents (e.g., Telegram messages) and topic mod
 Clone the repository or download the script:
 
 ```
-    git clone https://github.com/fr3dst4r/telegram-network-analysis.git
+    git clone https://github.com/fr3dst4r/topic-modelling.git
 ```
     
 Install the required Python packages from the requirements.txt file using pip:
